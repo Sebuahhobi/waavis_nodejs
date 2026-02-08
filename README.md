@@ -16,10 +16,10 @@ npm install @sebuahhobi/waavis
 ### 1) Simple function
 
 ```js
-const { sendChat } = require('@sebuahhobi/waavis');
+const waavis = require('@sebuahhobi/waavis');
 
 async function main() {
-  const result = await sendChat({
+  const result = await waavis.sendChat({
     token: 'DEVICE_TOKEN',
     to: '628xxxxxx',
     message: 'Halo'
@@ -34,10 +34,10 @@ main().catch(console.error);
 ### 1b) Simple function (POST)
 
 ```js
-const { sendChatPost } = require('@sebuahhobi/waavis');
+const waavis = require('@sebuahhobi/waavis');
 
 async function main() {
-  const result = await sendChatPost({
+  const result = await waavis.sendChatPost({
     token: 'DEVICE_TOKEN',
     to: '62812xxxx@s.whatsapp.net',
     message: 'Halo',
@@ -53,10 +53,10 @@ main().catch(console.error);
 ### 1c) Simple function (POST link)
 
 ```js
-const { sendChatLinkPost } = require('@sebuahhobi/waavis');
+const waavis = require('@sebuahhobi/waavis');
 
 async function main() {
-  const result = await sendChatLinkPost({
+  const result = await waavis.sendChatLinkPost({
     token: 'DEVICE_TOKEN',
     to: '62822xxxxxxx',
     message: 'Halo',
