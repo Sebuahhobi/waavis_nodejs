@@ -1,0 +1,28 @@
+{
+  "name": "@sebuahhobi/waavis",
+  "version": "1.0.0",
+  "description": "WAAVIS Unofficial WhatsApp API client",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "api",
+    "gateway",
+    "automation",
+    "waavis"
+  ],
+  "author": "sebuahhobi",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
